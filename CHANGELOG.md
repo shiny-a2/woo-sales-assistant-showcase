@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.32] - 2026-12-14
+
+New offline checks cover product selection, separate workspaces, interrupted imports and late replies after human takeover. Repeating an import must preserve corrections and deletions. The evaluation uses synthetic records and simulated external services. It establishes local behaviour only.
+
 ## [0.2.31] - 2026-12-14
 
 Checking a photo could erase earlier preferences. A correction could also drop the replacement material and the revised spending limit. An anonymous three-channel scenario now finds the one item that satisfies all three requirements, even when the simulated provider repeats stale criteria. These are isolated test results.

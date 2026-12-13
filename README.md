@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.31 follows a shopper who checks a photo, changes the strap material and lowers the budget. The search keeps the original audience and applies the new choices together.
+Showcase 0.2.32 adds a reproducible offline evaluation for shopping conversations. A synthetic customer can revise a search, lose connectivity and resume without a duplicate action.
 
 ## Comparing a watch the customer already owns
 
