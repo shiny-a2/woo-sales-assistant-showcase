@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.33] - 2026-12-14
+
+A shopper can rule out a material without choosing its replacement. The watch search checks declared strap designs and skips uncertain matches. If the search comes up empty, an earlier selection can no longer supply a rejected photo. Simulated conversations cover three channels, a restart and a later request for a lower price.
+
 ## [0.2.32] - 2026-12-14
 
 New offline checks cover product selection, separate workspaces, interrupted imports and late replies after human takeover. Repeating an import must preserve corrections and deletions. The evaluation uses synthetic records and simulated external services. It establishes local behaviour only.
