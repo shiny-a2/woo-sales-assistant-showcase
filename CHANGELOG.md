@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.35] - 2026-12-14
+
+A human takeover now invalidates outstanding automatic replies in the tested chat paths. This prevents a late suggestion from interrupting the conversation. Offline examples cover separate shoppers, product photos, follow-ups and a revised budget after handback. An isolated browser test uses a simulated store backend.
+
 ## [0.2.34] - 2026-12-14
 
 A narrow-screen browser exercise checks Persian and English text direction independently and displays the same instant in two time zones. Separate offline tests verify that unknown strap designs cannot qualify as a confirmed alternative. These checks cover isolated examples only.

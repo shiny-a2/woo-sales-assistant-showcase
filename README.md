@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.34 adds offline checks for full Persian and English messages and device-local timestamps. A separate shopping fixture verifies that a rejected material stays excluded after a photo request.
+Showcase 0.2.35 checks that an operator can take over while a reply is being prepared. Returning the conversation to the assistant lets the shopper continue with a new request.
 
 ## Comparing a watch the customer already owns
 
