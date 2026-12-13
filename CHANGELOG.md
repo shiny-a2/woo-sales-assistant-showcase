@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.25] - 2026-12-13
+
+A restart used to erase the product list behind a shopper's follow-up. In a synthetic test the assistant previously recovered zero of three options. It now recovers all three in order, remembers the selected pair and uses current stock to choose the faster dispatch option. The same test passed through three channel handlers. Checks also cover expired selections, account changes and revised prices. These results measure conversation continuity. Purchase impact is unknown.
+
 ## [0.2.24] - 2026-12-13
 
 A list of inline links could leave the conversation without a record of the selected products. The assistant now checks those links against the current search and preserves their order in product cards. In a targeted example, a list that previously recorded zero cards recorded all three after the change. The next question correctly selected two of them in reverse order. Additional tests cover conflicting product codes, invalid links and unavailable items.

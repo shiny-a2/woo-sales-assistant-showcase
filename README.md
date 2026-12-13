@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.24 covers a shopper who asks about the third and first items after receiving a list of product links. The assistant can turn those links into verified cards while keeping the order the shopper saw. That lets the next question refer to the same products.
+Showcase 0.2.25 follows a shopper who compares the third and first products, then asks which of the two ships sooner. The assistant can keep those choices through a service restart and check current availability before sharing a link. The new feature needs no saved chat transcript.
 
 ## Comparing a watch the customer already owns
 
