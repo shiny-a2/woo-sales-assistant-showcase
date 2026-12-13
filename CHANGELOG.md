@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.36] - 2026-12-14
+
+A portable offline exercise replays customer preferences and human takeover with matching conversation IDs in separate workspaces. An uncertain reply stays under review and a confirmed reply cannot be repeated. The results describe synthetic tests only.
+
 ## [0.2.35] - 2026-12-14
 
 A human takeover now invalidates outstanding automatic replies in the tested chat paths. This prevents a late suggestion from interrupting the conversation. Offline examples cover separate shoppers, product photos, follow-ups and a revised budget after handback. An isolated browser test uses a simulated store backend.
