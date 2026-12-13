@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.34] - 2026-12-14
+
+A narrow-screen browser exercise checks Persian and English text direction independently and displays the same instant in two time zones. Separate offline tests verify that unknown strap designs cannot qualify as a confirmed alternative. These checks cover isolated examples only.
+
 ## [0.2.33] - 2026-12-14
 
 A shopper can rule out a material without choosing its replacement. The watch search checks declared strap designs and skips uncertain matches. If the search comes up empty, an earlier selection can no longer supply a rejected photo. Simulated conversations cover three channels, a restart and a later request for a lower price.
