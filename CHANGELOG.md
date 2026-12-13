@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.21] - 2026-12-13
+
+A price lookup could stop before the last letter of a model code and select a different variant. The website and messaging assistant now check the full reference and avoid picking a product when several records match. A targeted catalogue check improved from zero to eight correct selections across eight deliberately similar variants. A separate set of eight available products returned matching purchase links. These checks measure retrieval accuracy on a small sample. No sales outcomes were measured.
+
 ## [0.2.20] - 2026-12-13
 
 A shop reply could stay in the editor when decorative icons changed during typing. The messaging integration now prepares plain text before verification. Browser tests cover duplicate conversation panels, conflicting message previews, product links and drafts consisting of an image.

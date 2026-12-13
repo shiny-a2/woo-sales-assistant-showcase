@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.20 covers a messaging editor that turns emoji into images. The assistant prepares a plain text reply so it can verify the exact product links and prices before sending. Matching copies of one conversation in adjacent panels are handled once.
+Showcase 0.2.21 covers a one-letter difference that can change the product a shopper receives. Direct price and availability questions keep the entire model code, including its suffix. Shoppers can use Persian or Arabic digits and get a link to the matching item when available.
 
 ## Comparing a watch the customer already owns
 
