@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.22] - 2026-12-13
+
+A shopper could ask about the third and first options and get the wrong order or lose the connection to the list. The assistant now reads the requested positions in order and checks both products before comparing them. Eight targeted examples of position handling improved from one correct result to eight. Separate checks with store data confirmed prices, differences and purchase links for three pairs. These tests do not measure sales.
+
 ## [0.2.21] - 2026-12-13
 
 A price lookup could stop before the last letter of a model code and select a different variant. The website and messaging assistant now check the full reference and avoid picking a product when several records match. A targeted catalogue check improved from zero to eight correct selections across eight deliberately similar variants. A separate set of eight available products returned matching purchase links. These checks measure retrieval accuracy on a small sample. No sales outcomes were measured.
