@@ -4,6 +4,12 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.39] - 2026-12-14
+
+A shopper can correct a product code even when replying to an older suggestion. In simulated conversations the assistant drops the earlier photo, keeps the full model number and gives the updated price. It also explains when a verified photo is missing.
+
+The offline trial covers similar watches and printers. The shopper can decline a link, return to the conversation and ask for it later. The exercise used fictional catalogues and simulated delivery. Live results remain unverified.
+
 ## [0.2.38] - 2026-12-14
 
 A release candidate keeps the shopper’s earlier preferences when interpreting an image caption. The catalogue exercise checks that a rejected material stays excluded, the revised price limit holds, and product links appear on request.
