@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.37] - 2026-12-14
+
+A synthetic store exercise checks that simultaneous retries produce a single reply. When confirmation is lost, the simulated store can reconcile the previous result after a restart. Another test verifies that a revised customer request can proceed after a human returns the conversation. In a separate consent exercise, a visitor reviews a service request and approves a single contact method. Editing the request requires fresh permission. Declining contact records no lead, and a duplicate submission counts only once after a matching receipt. These checks cover an isolated prototype only.
+
 ## [0.2.36] - 2026-12-14
 
 A portable offline exercise replays customer preferences and human takeover with matching conversation IDs in separate workspaces. An uncertain reply stays under review and a confirmed reply cannot be repeated. The results describe synthetic tests only.
