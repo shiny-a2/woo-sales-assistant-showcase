@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.29] - 2026-12-13
+
+A shopper who switched from an available product to a sold-out variant could still get details about the earlier item on the next turn. The assistant now remembers the variant the shopper named and withholds its purchase link when unavailable. Synthetic checks covered short model codes, leading zeros, Persian digits, ambiguous results and requests for a link alone. Standalone verification codes and prices remain outside direct model lookup.
+
 ## [0.2.28] - 2026-12-13
 
 The assistant now identifies which products each reply actually offers. In a scripted shopping session the comparison had two links, the cheaper selection had one and the thank-you had none. In a separate test, two clicks on one suggestion counted as one clicked product. Adding a different product to the cart earned the suggestion no credit. The new report depends on storefront events. These examples demonstrate measurement behavior in tests and provide no evidence of sales growth.
