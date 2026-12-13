@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.20] - 2026-12-13
+
+A shop reply could stay in the editor when decorative icons changed during typing. The messaging integration now prepares plain text before verification. Browser tests cover duplicate conversation panels, conflicting message previews, product links and drafts consisting of an image.
+
 ## [0.2.19] - 2026-12-13
 
 A live test exposed an incorrect switch from a retail question to the resale workflow. The assistant now checks the actual conversation and product context before switching. Tests cover a retail follow-up, genuine resale requests and selection of the original product reference.
