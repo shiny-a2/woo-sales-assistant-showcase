@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.26] - 2026-12-13
+
+Some product replies lost the greeting when repeated prices and links were removed. Direct answers could also skip the greeting. In five scripted Persian openings, the assistant greeted the shopper in one case before the change and all five afterwards. The scenarios cover product lists, business hours, a model lookup and a simple hello. Separate checks cover follow-up questions, requests for brevity, sensitive topics and gift timing. These checks measure response behavior. They do not measure customer satisfaction or sales.
+
 ## [0.2.25] - 2026-12-13
 
 A restart used to erase the product list behind a shopper's follow-up. In a synthetic test the assistant previously recovered zero of three options. It now recovers all three in order, remembers the selected pair and uses current stock to choose the faster dispatch option. The same test passed through three channel handlers. Checks also cover expired selections, account changes and revised prices. These results measure conversation continuity. Purchase impact is unknown.
