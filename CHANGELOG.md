@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.31] - 2026-12-14
+
+Checking a photo could erase earlier preferences. A correction could also drop the replacement material and the revised spending limit. An anonymous three-channel scenario now finds the one item that satisfies all three requirements, even when the simulated provider repeats stale criteria. These are isolated test results.
+
 ## [0.2.30] - 2026-12-14
 
 A shopper who remembered the brand could still be asked for a product code. The assistant now resolves an unambiguous selection from the recent conversation, even after an interruption. If two products match, it asks one question using those options. Synthetic tests covered reordered results, price and stock changes, failed image downloads, draft protection and requests for only a link. These tests measure response behaviour and do not establish delivery or paid sales.
