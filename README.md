@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.17 covers how the sales assistant handles a firm budget. Customers can refine a selection by colour or strap while keeping the price limit they already gave. Matching alternatives from different brands appear earlier, and product cards receive a second price check before display.
+Showcase 0.2.18 covers follow-up questions about products already displayed. A shopper can ask for the lowest-priced matching option from a shortlist. The assistant checks those specific items again, keeps the conversation private and points out useful differences without repeating a list of card prices.
 
 ## Comparing a watch the customer already owns
 

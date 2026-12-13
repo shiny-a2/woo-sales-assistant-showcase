@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.18] - 2026-12-13
+
+An answer to a follow-up question could substitute another product at the same price. The assistant now checks the exact items in the recent selection for a direct request for the least expensive option. Tests cover availability changes, requested colours, price limits and separate conversations. The introduction to a set of product cards can highlight a useful price or delivery difference in one sentence.
+
 ## [0.2.17] - 2026-12-13
 
 A shopper who set a maximum price could receive more expensive suggestions. Catalogue search now keeps explicit limits separate from approximate targets and checks the price again before showing cards. The assistant can retain stated preferences during short follow-ups and skip a repeated budget question. Three sample searches returned ten over-budget suggestions before the change and none after it. This check measured relevance, with no claim about sales conversion.
