@@ -4,6 +4,12 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.38] - 2026-12-14
+
+A release candidate keeps the shopper’s earlier preferences when interpreting an image caption. The catalogue exercise checks that a rejected material stays excluded, the revised price limit holds, and product links appear on request.
+
+Simulated handoffs interrupt voice transcription, photo analysis and follow-up work. An older response stays suppressed even if a colleague immediately returns the conversation. These tests cover the source candidate. Live media support varies by channel.
+
 ## [0.2.37] - 2026-12-14
 
 A synthetic store exercise checks that simultaneous retries produce a single reply. When confirmation is lost, the simulated store can reconcile the previous result after a restart. Another test verifies that a revised customer request can proceed after a human returns the conversation. In a separate consent exercise, a visitor reviews a service request and approves a single contact method. Editing the request requires fresh permission. Declining contact records no lead, and a duplicate submission counts only once after a matching receipt. These checks cover an isolated prototype only.
