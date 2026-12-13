@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.29 follows a shopper asking for a specific model. The assistant recognises short codes, references typed with spaces and explicitly labelled numeric codes. When someone asks for just the purchase link, a unique available match gets one link. A follow-up about a sold-out variant stays with that variant.
+Showcase 0.2.30 follows a customer choosing one item from a short list. The assistant can reconnect a photo request to the earlier options, check the selected item again and pair its first gallery image with its name and price. Shoppers can continue in the conversation or ask for a product link.
 
 ## Comparing a watch the customer already owns
 
