@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.16] - 2026-12-13
+
+A quick follow-up could replace a message preview while the assistant waited for delivery confirmation. The updated inbox lets the new turn proceed without retrying the previous answer or marking it as delivered. A regression test reproduces this timing issue.
+
 ## [0.2.15] - 2026-12-13
 
 The business inbox now detects a lost connection even when cached conversations are still visible. It reconnects automatically and checks the current conversation before sending. A new customer question can proceed after an interrupted attempt without repeating the earlier message. Browser and recovery tests cover an outage during response generation, duplicate prevention, restart recovery and operator pauses.

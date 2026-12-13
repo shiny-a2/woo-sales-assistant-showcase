@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.15 covers recovery after a business inbox loses its live connection. A cached conversation list can remain visible during an outage. The assistant checks for fresh network activity, reconnects when the inbox is idle and verifies the intended conversation before sending. Operators retain control of paused conversations and human handoffs.
+Showcase 0.2.16 covers recovery after a business inbox loses its live connection. A cached conversation list can remain visible during an outage. The assistant checks for fresh network activity, reconnects when the inbox is idle and verifies the intended conversation before sending. When a new question replaces a previous message preview, the earlier attempt no longer delays the next eligible answer. Operators retain control of paused conversations and human handoffs.
 
 ## Comparing a watch the customer already owns
 
