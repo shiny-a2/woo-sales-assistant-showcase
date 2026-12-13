@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.23] - 2026-12-13
+
+Six synthetic questions about dispatch speed previously fell outside the direct comparison path. All six now select the faster option in that scenario. Additional checks cover equal shipping windows, ambiguous follow-ups and incomplete stock records. Three pairs of published products were also checked against store data. These are product selection tests. Purchase impact is unknown.
+
 ## [0.2.22] - 2026-12-13
 
 A shopper could ask about the third and first options and get the wrong order or lose the connection to the list. The assistant now reads the requested positions in order and checks both products before comparing them. Eight targeted examples of position handling improved from one correct result to eight. Separate checks with store data confirmed prices, differences and purchase links for three pairs. These tests do not measure sales.

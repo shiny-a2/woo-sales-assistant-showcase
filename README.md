@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.22 covers a shopper comparing two products from a shortlist. The assistant keeps the original option numbers, calculates the price difference and points out up to two documented features that differ. A request for just the cheaper item can lead directly to its purchase link.
+Showcase 0.2.23 covers a time-sensitive gift purchase. A shopper can compare two options, then ask which ships sooner. The assistant checks both items again and links to the faster option when the store can establish a difference. It avoids promising an arrival date based on dispatch speed alone.
 
 ## Comparing a watch the customer already owns
 
