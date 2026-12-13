@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.27] - 2026-12-13
+
+In a scripted conversation, a request for one less expensive watch produced three watches at the same price as the lowest original option. The assistant now checks for a strictly lower price. When that search found no new match, it explained the result and asked whether a different strap would work. After consent it returned one verified lower-priced option. A separate test kept the original strap when the shopper asked for a price below the second watch. These tests checked catalogue accuracy and conversation flow. They do not measure purchases.
+
 ## [0.2.26] - 2026-12-13
 
 Some product replies lost the greeting when repeated prices and links were removed. Direct answers could also skip the greeting. In five scripted Persian openings, the assistant greeted the shopper in one case before the change and all five afterwards. The scenarios cover product lists, business hours, a model lookup and a simple hello. Separate checks cover follow-up questions, requests for brevity, sensitive topics and gift timing. These checks measure response behavior. They do not measure customer satisfaction or sales.
