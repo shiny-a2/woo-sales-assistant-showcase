@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.28] - 2026-12-13
+
+The assistant now identifies which products each reply actually offers. In a scripted shopping session the comparison had two links, the cheaper selection had one and the thank-you had none. In a separate test, two clicks on one suggestion counted as one clicked product. Adding a different product to the cart earned the suggestion no credit. The new report depends on storefront events. These examples demonstrate measurement behavior in tests and provide no evidence of sales growth.
+
 ## [0.2.27] - 2026-12-13
 
 In a scripted conversation, a request for one less expensive watch produced three watches at the same price as the lowest original option. The assistant now checks for a strictly lower price. When that search found no new match, it explained the result and asked whether a different strap would work. After consent it returned one verified lower-priced option. A separate test kept the original strap when the shopper asked for a price below the second watch. These tests checked catalogue accuracy and conversation flow. They do not measure purchases.
