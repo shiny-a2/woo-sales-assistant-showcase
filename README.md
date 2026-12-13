@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.14 covers chat responsiveness while products and contacts are refreshed. A recipient confirmed delivery of a live business inbox reply. Operators can pause replies for individual conversations and review uncertain deliveries.
+Showcase 0.2.15 covers recovery after a business inbox loses its live connection. A cached conversation list can remain visible during an outage. The assistant checks for fresh network activity, reconnects when the inbox is idle and verifies the intended conversation before sending. Operators retain control of paused conversations and human handoffs.
 
 ## Comparing a watch the customer already owns
 

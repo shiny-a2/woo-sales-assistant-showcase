@@ -4,6 +4,10 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.15] - 2026-12-13
+
+The business inbox now detects a lost connection even when cached conversations are still visible. It reconnects automatically and checks the current conversation before sending. A new customer question can proceed after an interrupted attempt without repeating the earlier message. Browser and recovery tests cover an outage during response generation, duplicate prevention, restart recovery and operator pauses.
+
 ## [0.2.14] - 2026-11-25
 
 The inbox checks the active conversation again when a sales reply is ready. Each incoming message starts with its own error history. An operator can retry one matching request that stopped before submission. Local browser and state tests cover delayed conversation rows, message matching and duplicate prevention.
