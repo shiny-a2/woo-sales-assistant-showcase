@@ -4,6 +4,12 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.44] - 2026-12-14
+
+A shopper asked about something they had seen online. Without a verified visit, the assistant asked for a product code or a photo. When the shopper changed to a gift and lowered the budget, the assistant kept the requested style and showed a matching item at its updated price. It shared a link only when asked and sought confirmation before continuing the purchase.
+
+The exercise checks a common recommendation mistake. Showing someone an item is weak evidence of their own taste, especially when they are buying for someone else. The test used fictional products and simulated conversations. No browsing history was collected and no sale was recorded.
+
 ## [0.2.43] - 2026-12-14
 
 A shopper chooses a model, corrects the order they want help with and asks to speak to a person in the same chat. The exercise checked that a request for text support does not authorize a call. It also checked what happens when the shopper changes their mind while the request is still in progress.
