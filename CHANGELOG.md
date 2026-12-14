@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.63] - 2026-12-14
+
+A shopper comparing two watches saw the difference in price and could continue the purchase in chat. When an image was unusable, the seller kept the first suitable gallery photo with the right name and price. An incomplete stock record no longer implied a dispatch date in this example.
+
+After a brief interruption the shopper changed the strap and lowered the budget. The older photo request was dropped. A human seller then took over and the assistant stayed quiet through a restart. After handback, a new request led to an updated quote and a question about proceeding. A link appeared only when requested.
+
+A fictional bookshop checked price comparisons, equal prices, changed stock and a revised budget. These were isolated tests with synthetic data. No customer received a message and no sale was recorded.
+
 ## [0.2.62] - 2026-12-14
 
 A shopper initially asked for a watch similar to a past purchase, then clarified that they meant a model they had viewed online. In this simulation the assistant found the exact watch, kept it selected after a budget change and refreshed the photo and price before offering help with the purchase. It shared one link when asked and respected a request to stop.
