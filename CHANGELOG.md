@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.57] - 2026-12-14
+
+A shopper asked about a discount, saw the chosen watch and proposed a lower price. The assistant distinguished the current offer from the shopper’s proposal. When the promotion ended, it asked for a fresh decision. The shopper declined and later requested the link to the same watch.
+
+A separate check kept the shopper’s preference for a lighter watch when it exceeded the revised budget. The assistant waited for the shopper to change priorities before suggesting a heavier model.
+
+The exercise also used a fictional headphone shop. All records and conversations were simulated. No customer received a message and no sale was recorded.
+
 ## [0.2.56] - 2026-12-14
 
 A shopper returned to a comparison and asked whether the more expensive watch was worth it. The assistant compared the weight and strap material, then explained when the lighter watch might justify the extra cost.
