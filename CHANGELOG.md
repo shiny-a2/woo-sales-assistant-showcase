@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.47] - 2026-12-14
+
+The shopper replied with just a measurement. The assistant used the previous question to compare two watch cases, explained the size difference and avoided promising a perfect fit.
+
+The next questions covered warranty details and exchanges. The assistant separated the warranty term from the local service provider and checked the item's discount status before answering. A request to speak to a person paused the automatic replies.
+
+This exercise used fictional products and simulated messages. No customer was contacted and no purchase or exchange was made.
+
 ## [0.2.46] - 2026-12-14
 
 The shopper asked whether a gift would arrive by Thursday. The assistant explained what was known about dispatch and asked once whether to look for a cheaper option. With a lower spending limit, it suggested a matching item ready to ship. The least expensive match needed more preparation time.
