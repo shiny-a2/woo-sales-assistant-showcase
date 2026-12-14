@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.62] - 2026-12-14
+
+A shopper initially asked for a watch similar to a past purchase, then clarified that they meant a model they had viewed online. In this simulation the assistant found the exact watch, kept it selected after a budget change and refreshed the photo and price before offering help with the purchase. It shared one link when asked and respected a request to stop.
+
+A separate bookstore exercise checked what happens when two editions are viewed at the same time. The assistant asks for a product code when the evidence is ambiguous. A staff recommendation, an item in a cart or a prior purchase cannot establish a product view.
+
+The inbox exercise also distinguished a sign-in prompt from a short connection interruption. All scenarios used synthetic data. No live browsing history was retrieved and no message or order was sent.
+
 ## [0.2.61] - 2026-12-14
 
 A shopper asked for something similar to their most recent purchase, with no repeats. The simulation distinguishes a confirmed purchase from an item the shopper viewed. When the evidence could not identify a single model, the assistant asked for its code.
