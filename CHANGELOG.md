@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.54] - 2026-12-14
+
+A shopper compared two watches and chose the lighter one. It sold out just before confirmation. The assistant named the unavailable watch and asked whether to check the other one. The shopper could decline or change the budget.
+
+With permission, the assistant showed the other watch with its first verified photo, name and current price. It explained that the watch was 13.5 grams heavier. When the price changed, the assistant asked for confirmation again and shared a link only when requested.
+
+The eight messages and inventory changes were fictional. No customer received a message and no sale was recorded.
+
 ## [0.2.53] - 2026-12-14
 
 One watch weighed 13.5 grams less. The other had a case 4 millimetres smaller. When a shopper asked for both advantages, the assistant asked which mattered more. A change of budget then left one choice, so the assistant explained the compromise without repeating the question.
