@@ -4,6 +4,12 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.45] - 2026-12-14
+
+The shopper asked for white. The assistant asked whether that meant the dial, strap or case. A one-word answer after reopening the chat was enough to update the recommendation. The shopper then changed brands and asked for just the price. After a pause, a new personal request started a separate search.
+
+The exercise checks that a change in the catalogue can stop an outdated recommendation from turning into a purchase request. A separate simulation checked that an old preference could not override a current choice. The tests used fictional records and simulated delivery. No customer was contacted or charged.
+
 ## [0.2.44] - 2026-12-14
 
 A shopper asked about something they had seen online. Without a verified visit, the assistant asked for a product code or a photo. When the shopper changed to a gift and lowered the budget, the assistant kept the requested style and showed a matching item at its updated price. It shared a link only when asked and sought confirmation before continuing the purchase.
