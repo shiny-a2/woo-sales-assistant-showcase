@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.49] - 2026-12-14
+
+The shopper asked to see the first and third watches. Each picture came with the matching name and price. When the shopper asked about the second picture, the assistant used the new pair in the order shown.
+
+A brand correction brought back the watch the shopper originally had in mind. The price changed during checkout review, so the assistant explained the new amount and asked for confirmation. It shared a link only when requested.
+
+This exercise used a fictional catalogue and simulated messages. No customer was contacted and no order was placed.
+
 ## [0.2.48] - 2026-12-14
 
 The shopper asked for time to decide and then withdrew a request for a price alert. The assistant acknowledged the pause without another sales pitch. Viewing a product did not trigger a reminder.

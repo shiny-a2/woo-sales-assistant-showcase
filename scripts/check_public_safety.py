@@ -49,7 +49,7 @@ APPROVED_PATHS = frozenset(
 )
 
 MAX_FILE_BYTES = 256 * 1024
-EXPECTED_VERSION = "0.2.48"
+EXPECTED_VERSION = "0.2.49"
 
 SECRET_PATTERNS: Tuple[Tuple[str, "re.Pattern[bytes]"], ...] = (
     ("private-key", re.compile(rb"-----BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----")),
