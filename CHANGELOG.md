@@ -4,6 +4,12 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.64] - 2026-12-14
+
+The latest shopping release is installed. The seller can explain a verified price difference, keep the first suitable gallery photo with the correct price, and handle a budget or product correction after an interruption. The inbox update preserves a human seller's pause and prevents stale replies in the tested scenarios.
+
+Validation passed 1,856 assistant tests, 80 inbox tests and 30 browser and channel scenarios. The installation passed health and integrity checks, and the prior files were verified for recovery. End-to-end customer delivery was exercised in simulation and remains open in the live channel.
+
 ## [0.2.63] - 2026-12-14
 
 A shopper comparing two watches saw the difference in price and could continue the purchase in chat. When an image was unusable, the seller kept the first suitable gallery photo with the right name and price. An incomplete stock record no longer implied a dispatch date in this example.

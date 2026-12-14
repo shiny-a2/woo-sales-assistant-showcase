@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.63 follows a shopper who changes the strap and budget after a connection drops. In a simulation, the seller shows the matching watch with its current price, steps aside when a person takes over and waits for a new question after the conversation returns.
+Showcase 0.2.64 records the approved rollout of the shopping correction and the human handback behavior. The installed services passed health and release integrity checks. Buyer-facing delivery still requires channel verification.
 
 ## Comparing a watch the customer already owns
 
