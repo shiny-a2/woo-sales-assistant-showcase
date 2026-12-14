@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.51] - 2026-12-14
+
+The shopper gave a new budget without a currency unit. The assistant asked for that unit and remembered the requested leather strap. The shopper then switched to steel. Each new photo came with the correct watch name and current price.
+
+When the shopper returned to buy, the latest model remained selected. A price change prompted another confirmation. Only an explicit request returned a link. An exact model request blocked a substitution even if another watch was less expensive.
+
+This exercise used a fictional catalogue and simulated messages. No customer was contacted and no order was placed.
+
 ## [0.2.50] - 2026-12-14
 
 A shopper asked for a watch similar to a previous purchase. With permission, the assistant used a confirmed purchase and ignored a cancelled order. When the evidence was incomplete, it asked for the exact model code.
