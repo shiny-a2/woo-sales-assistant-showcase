@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.56] - 2026-12-14
+
+A shopper returned to a comparison and asked whether the more expensive watch was worth it. The assistant compared the weight and strap material, then explained when the lighter watch might justify the extra cost.
+
+The shopper chose the cheaper watch and saw its photo, name and current price. When that price changed before confirmation, the assistant asked for fresh approval. It shared a link only when asked.
+
+A second example compared two travel bags. All product records, prices and messages were fictional. No customer received a message and no sale was recorded.
+
 ## [0.2.55] - 2026-12-14
 
 The leather watch was 13.5 grams lighter. The steel watch cost less. The assistant used the two product descriptions to explain that trade-off. A chain pattern alone could not establish the type of metal.
