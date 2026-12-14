@@ -4,6 +4,12 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.43] - 2026-12-14
+
+A shopper chooses a model, corrects the order they want help with and asks to speak to a person in the same chat. The exercise checked that a request for text support does not authorize a call. It also checked what happens when the shopper changes their mind while the request is still in progress.
+
+When the shopper returned to the comparison, the assistant remembered the second model, gave just its price and asked for confirmation before proceeding. The exercise used fictional orders and simulated channels. No customer was contacted and no sale was recorded.
+
 ## [0.2.42] - 2026-12-14
 
 A shopper reports a payment, returns to the chat and asks about an order. The assistant checks the selected order again when the account is verified and explains what a cancellation means. A receipt photo alone cannot confirm a payment. A reminder already being prepared stops when the payment question arrives.
