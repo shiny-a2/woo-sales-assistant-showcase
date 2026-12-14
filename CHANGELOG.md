@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.46] - 2026-12-14
+
+The shopper asked whether a gift would arrive by Thursday. The assistant explained what was known about dispatch and asked once whether to look for a cheaper option. With a lower spending limit, it suggested a matching item ready to ship. The least expensive match needed more preparation time.
+
+When the price changed, the assistant asked for approval again. The shopper would buy only if the gift could arrive on time. The purchase stayed on hold because the delivery date was unconfirmed.
+
+The exercise used a fictional catalogue and simulated messages. No real order or delivery took place.
+
 ## [0.2.45] - 2026-12-14
 
 The shopper asked for white. The assistant asked whether that meant the dial, strap or case. A one-word answer after reopening the chat was enough to update the recommendation. The shopper then changed brands and asked for just the price. After a pause, a new personal request started a separate search.
