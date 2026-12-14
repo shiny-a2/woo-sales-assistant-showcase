@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.61] - 2026-12-14
+
+A shopper asked for something similar to their most recent purchase, with no repeats. The simulation distinguishes a confirmed purchase from an item the shopper viewed. When the evidence could not identify a single model, the assistant asked for its code.
+
+The shopper lowered the budget after reopening the conversation. The assistant offered a different watch, checked its price again for a requested photo and asked for confirmation before involving a salesperson. The shopper received a link only after asking for it. The assistant respected a request to stop using purchase history and ended the conversation when asked.
+
+A fictional bookstore tested tied purchase times, mixed purchase channels and withdrawn permission. All examples used synthetic data. No customer was contacted and no order was placed.
+
 ## [0.2.60] - 2026-12-14
 
 A shopper asked for two watches within a budget that included delivery. The assistant showed each watch with its photo, name and current price, explained the difference in total cost and waited for the shopper to request a link. Asking for a closer look at the first watch preserved the original order.
