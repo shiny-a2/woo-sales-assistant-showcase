@@ -4,6 +4,12 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.41] - 2026-12-14
+
+A shopper checks the price of another model, then comes back to the original recommendation. The assistant checks that item again and asks for confirmation before involving a sales colleague. If the price changes, it asks for the new amount to be confirmed. If the shopper declines, the conversation stops there.
+
+The trial also tested duplicate requests, interrupted connections and a return to the conversation. A draft or a shopper’s report of payment cannot establish a completed sale. The exercise used fictional products and simulated transactions. No customer orders or payments were processed.
+
 ## [0.2.40] - 2026-12-14
 
 A shopper comparing two models can change the budget and ask for just one price. The assistant keeps the original order of the options and distinguishes the last item discussed from its recommendation.
