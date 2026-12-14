@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.52] - 2026-12-14
+
+A shopper returned after a pause to choose a gift. The shopper stated a budget once, then chose a classic style and a leather strap in separate messages. The assistant used those preferences to show a matching watch with its first verified photo, name and current price.
+
+The assistant distinguished dispatch from arrival, asked for confirmation before manual review and shared a link only when requested. An earlier personal purchase could no longer decide which gift to recommend.
+
+The eight messages, purchase history and catalogue were fictional. No customer received a message and no order was placed.
+
 ## [0.2.51] - 2026-12-14
 
 The shopper gave a new budget without a currency unit. The assistant asked for that unit and remembered the requested leather strap. The shopper then switched to steel. Each new photo came with the correct watch name and current price.

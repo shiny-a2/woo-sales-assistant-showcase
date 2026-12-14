@@ -2,7 +2,7 @@
 
 Public showcase of the safety architecture behind moving a live, multi-channel WooCommerce sales assistant from a single prompt-driven model toward a deterministic, auditable sales-decision engine — without a big-bang change to a system that is already holding real customer conversations across the web and messaging channels.
 
-Showcase 0.2.51 follows a shopper who reopens a conversation to lower a budget and change a watch strap preference. A brief question clarifies an amount before the assistant offers a watch or shares a link.
+Showcase 0.2.52 follows a shopper who pauses a personal purchase and returns to choose a gift. In this simulation, the assistant keeps the gift budget through short replies about style and material. The shopper can ask about delivery and continue in the same conversation.
 
 ## Comparing a watch the customer already owns
 
