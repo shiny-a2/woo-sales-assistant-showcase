@@ -4,6 +4,12 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.40] - 2026-12-14
+
+A shopper comparing two models can change the budget and ask for just one price. The assistant keeps the original order of the options and distinguishes the last item discussed from its recommendation.
+
+An offline exercise reopened the conversation between each step, checked the recommended photo and withheld the product link until the shopper asked. It also checked that a price change or missing catalogue evidence could block a link. The exercise used fictional products and simulated delivery.
+
 ## [0.2.39] - 2026-12-14
 
 A shopper can correct a product code even when replying to an older suggestion. In simulated conversations the assistant drops the earlier photo, keeps the full model number and gives the updated price. It also explains when a verified photo is missing.
