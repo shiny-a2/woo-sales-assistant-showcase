@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.53] - 2026-12-14
+
+One watch weighed 13.5 grams less. The other had a case 4 millimetres smaller. When a shopper asked for both advantages, the assistant asked which mattered more. A change of budget then left one choice, so the assistant explained the compromise without repeating the question.
+
+The shopper could rule out a watch, pause, adjust the budget and review the remaining choice in chat with its photo, name and current price. The assistant shared a product link only on request.
+
+This eight-message exercise used a fictional catalogue. No customer received a message and no purchase was made.
+
 ## [0.2.52] - 2026-12-14
 
 A shopper returned after a pause to choose a gift. The shopper stated a budget once, then chose a classic style and a leather strap in separate messages. The assistant used those preferences to show a matching watch with its first verified photo, name and current price.
