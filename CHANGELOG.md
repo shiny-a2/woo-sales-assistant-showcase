@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.58] - 2026-12-14
+
+A shopper returned to a comparison and asked whether two offers could be combined. The assistant kept the chosen watch in view, showed the current price with its photo and explained when an extra saving was only an estimate. After the shopper declined the offer, the assistant sent the product link only when asked.
+
+The exercise also covered a guest, a change in the store’s rules and a shopper withdrawing permission. When purchase history was incomplete, the assistant left eligibility open. A fictional headphone shop tested the eligibility rules independently.
+
+All interactions were simulated. No customer received a message, no discount was applied and no sale was recorded.
+
 ## [0.2.57] - 2026-12-14
 
 A shopper asked about a discount, saw the chosen watch and proposed a lower price. The assistant distinguished the current offer from the shopper’s proposal. When the promotion ended, it asked for a fresh decision. The shopper declined and later requested the link to the same watch.
