@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.60] - 2026-12-14
+
+A shopper asked for two watches within a budget that included delivery. The assistant showed each watch with its photo, name and current price, explained the difference in total cost and waited for the shopper to request a link. Asking for a closer look at the first watch preserved the original order.
+
+In the same exercise, the shopper chose a black dial and then ruled out leather. The assistant kept the dial colour, suggested one matching metal strap and explained when the delivered price exceeded a revised budget. The item price and postage later changed by equal amounts in opposite directions. The assistant explained why the total stayed the same and asked for fresh approval. The shopper declined and the conversation stopped.
+
+A fictional bookstore also tested editions, tied prices, missing fees and duplicate listings. All examples were simulated. No customer received a message and no sale was recorded.
+
 ## [0.2.59] - 2026-12-14
 
 A shopper chose a watch and asked how much room was left in their budget for delivery. Across eleven simulated messages, the assistant remembered the watch, showed the requested photo and explained how a different destination put the purchase over budget. When the delivery fee changed during approval, it asked the shopper to confirm the new total.
