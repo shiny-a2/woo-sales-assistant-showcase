@@ -4,6 +4,14 @@ All notable changes to this public showcase are documented here. The showcase
 describes the safety architecture of a private system; it contains no source,
 prompts, credentials, or customer data.
 
+## [0.2.48] - 2026-12-14
+
+The shopper asked for time to decide and then withdrew a request for a price alert. The assistant acknowledged the pause without another sales pitch. Viewing a product did not trigger a reminder.
+
+When the shopper returned, the assistant checked the recommended watch again and explained the price difference using the last quote for that model. It shared a link only when asked.
+
+The exercise used a fictional catalogue and simulated messages. No customer was contacted and no live alerts were enabled.
+
 ## [0.2.47] - 2026-12-14
 
 The shopper replied with just a measurement. The assistant used the previous question to compare two watch cases, explained the size difference and avoided promising a perfect fit.
